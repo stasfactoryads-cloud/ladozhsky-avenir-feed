@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Обновлено: 2026-12-06 05:01 МСК. Источник: psk-info.ru, проект Ladozhsky AVENIR -->
-<yml_catalog date="2026-12-06 05:01">
+<!-- Обновлено: 2026-12-07 05:15 МСК. Источник: psk-info.ru, проект Ladozhsky AVENIR -->
+<yml_catalog date="2026-12-07 05:15">
 <shop>
   <name>Ladozhsky AVENIR</name>
   <company>Группа компаний ПСК</company>
@@ -8,26 +8,6 @@
   <currencies><currency id="RUR" rate="1"/></currencies>
   <categories><category id="1">Апартаменты</category></categories>
   <offers>
-<offer id="101050" available="true">
-  <name>Апартаменты 26.63 м²</name>
-  <url>https://ladoczsky.avenirspb.ru/</url>
-  <picture>https://raw.githubusercontent.com/stasfactoryads-cloud/ladozhsky-avenir-feed/main/plans/101050.png</picture>
-  <picture>https://raw.githubusercontent.com/stasfactoryads-cloud/ladozhsky-avenir-feed/main/plans/101050-floor.png</picture>
-  <picture>https://storage.yandexcloud.net/psk-media/media/p/si/i/a3e31d2e668fab6d7f37188add04f192b206789d.jpg</picture>
-  <picture>https://storage.yandexcloud.net/psk-media/media/p/si/i/ba7a4cd5591f6ca7c60ec052c391f04c9d37e095.jpg</picture>
-  <picture>https://storage.yandexcloud.net/psk-media/media/p/si/i/d7e9194ec4b75747c4e29b857477a0d0616efdf4.jpg</picture>
-  <picture>https://storage.yandexcloud.net/psk-media/media/p/si/i/43eb0c95d976b836d27fd13646b74630a6cb8200.jpg</picture>
-  <picture>https://storage.yandexcloud.net/psk-media/media/p/si/i/c539efb56106d785b51b4b7b14b9083f10709d65.jpg</picture>
-  <price>6100000</price>
-  <currencyId>RUR</currencyId>
-  <categoryId>1</categoryId>
-  <description><![CDATA[<p>Площадь 26.63 м², этаж 13 из 14, корпус 1, номер 1334.</p><ul><li>Можно приобрести сразу с мебелью и техникой</li><li>На этот вариант действует дополнительная скидка, узнать в офисе продаж</li><li>Можно купить в рассрочку под 0%</li><li>Закажите звонок ипотечного брокера, подберем лучшую программу</li></ul>]]></description>
-  <param name="Площадь">26.63 м²</param>
-  <param name="Этаж">13 из 14</param>
-  <param name="Отделка">С отделкой</param>
-  <param name="Корпус">1</param>
-  <param name="Номер">1334</param>
-</offer>
 <offer id="100226" available="true">
   <name>Апартаменты 26.67 м²</name>
   <url>https://ladoczsky.avenirspb.ru/</url>
